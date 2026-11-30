@@ -17,13 +17,6 @@ The project explores how challenge-based innovation, alternative financing mecha
 - Innovator and partner interest forms
 - Responsive, technology-inspired web design
 
-## Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
 ## Project Status
 
 Concept-stage initiative and website prototype, developed in November 2026 for academic purposes.
