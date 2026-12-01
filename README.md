@@ -1,6 +1,6 @@
 # TerraCircuit 🌱
 
-[**View Live Website**](https://kangyuetong.github.io/terracircuit/)
+[**View Live Website**](https://kangyuetong.github.io/terracircuit/#home)
 
 ## Project Overview
 
