@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-TerraCircuit is a conservation technology initiative developed as part of a postgraduate group project at University College London (UCL).
+MWI is a conservation technology initiative developed as part of a postgraduate group project at University College London (UCL).
 
 The project explores how challenge-based innovation, alternative financing mechanisms and cross-sector collaboration can improve the affordability and accessibility of biodiversity monitoring technologies across Southeast Asia.
 
